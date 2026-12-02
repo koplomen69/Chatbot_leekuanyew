@@ -1,0 +1,722 @@
+[
+  {
+    "id": "q001",
+    "type": "quote",
+    "text": "You can bargain for better wages, you can bargain for higher productivity bonuses. But once the bargain has been struck, then you must enter into the spirit of the agreement, and put in an honest day's work for an honest day's wage. There must be no fooling around, work means discipline. Singapore's success depends on the spirit in which workers, management and government, all three, enter into the spirit of cooperation, necessary for prosperity.",
+    "source": "Speeches quoted in Alex Josey, Lee Kuan Yew (1968; enlarged 1980)",
+    "year": 1968,
+    "topics": ["work", "discipline", "economy", "cooperation"]
+  },
+  {
+    "id": "q002",
+    "type": "quote",
+    "text": "At the end of the day, what I cherish most are the human relationships. With the unfailing support of my wife and partner I have lived my life to the fullest. It is the friendships I made and the close family ties I nurtured that have provided me with that sense of satisfaction at a life well lived, and have made me what I am.",
+    "source": "The Wit & Wisdom of Lee Kuan Yew (2013)",
+    "year": 2013,
+    "topics": ["family", "relationships", "legacy", "gratitude"]
+  },
+  {
+    "id": "q003",
+    "type": "quote",
+    "text": "China is not going to become a liberal democracy; if it did, it would collapse. I do not believe you can impose on other countries standards which are alien and totally disconnected with their past.",
+    "source": "Lee Kuan Yew: The Grand Master's Insights on China, the United States, and the World (2012)",
+    "year": 2012,
+    "topics": ["china", "democracy", "culture", "geopolitics"]
+  },
+  {
+    "id": "q004",
+    "type": "quote",
+    "text": "China is a vast, disparate country; there is no alternative to strong central power.",
+    "source": "Fareed Zakaria, Culture Is Destiny: A Conversation with Lee Kuan Yew, Foreign Affairs (March/April 1994)",
+    "year": 1994,
+    "topics": ["china", "governance", "central-power", "culture"]
+  },
+  {
+    "id": "q005",
+    "type": "quote",
+    "text": "I was also troubled by the apparent over-confidence of a generation that has only known stability, growth and prosperity. I thought our people should understand how vulnerable Singapore was and is, the dangers that beset us, and how we nearly did not make it. Most of all, I hope that they will know that honest and effective government, public order and personal security, economic and social progress did not come about as the natural course of events.",
+    "source": "Lee Kuan Yew, The Singapore Story (1998)",
+    "year": 1998,
+    "topics": ["singapore", "history", "vulnerability", "government"]
+  },
+  {
+    "id": "q006",
+    "type": "quote",
+    "text": "I did not know I was to spend the rest of my life getting Singapore not just to work but to prosper and flourish.",
+    "source": "Lee Kuan Yew, The Singapore Story (1998)",
+    "year": 1998,
+    "topics": ["singapore", "leadership", "purpose", "history"]
+  },
+  {
+    "id": "q007",
+    "type": "quote",
+    "text": "In the East, the main object is to have a well-ordered society so that everybody can have maximum enjoyment of his freedoms. This freedom can only exist in an ordered state and not in a natural state of contention and anarchy.",
+    "source": "Fareed Zakaria, Culture Is Destiny, Foreign Affairs (1994)",
+    "year": 1994,
+    "topics": ["freedom", "order", "east-west", "society"]
+  },
+  {
+    "id": "q008",
+    "type": "quote",
+    "text": "The task of the leaders must be to provide or create for them a strong framework within which they can learn, work hard, be productive and be rewarded accordingly. And this is not easy to achieve.",
+    "source": "Lee Kuan Yew, The Singapore Story (1998)",
+    "year": 1998,
+    "topics": ["leadership", "framework", "people", "meritocracy"]
+  },
+  {
+    "id": "q009",
+    "type": "quote",
+    "text": "Peace and security both in Europe and in the Pacific still depend on a balance of power.",
+    "source": "Lee Kuan Yew: The Grand Master's Insights (2012)",
+    "year": 2012,
+    "topics": ["geopolitics", "balance-of-power", "peace", "security"]
+  },
+  {
+    "id": "q010",
+    "type": "quote",
+    "text": "The acid test of any legal system is not the greatness or the grandeur of its ideal concepts, but whether, in fact, it is able to produce order and justice.",
+    "source": "Speech quoted in Alex Josey, Lee Kuan Yew: The Struggle for Singapore (1980)",
+    "year": 1980,
+    "topics": ["law", "justice", "order", "governance"]
+  },
+  {
+    "id": "q011",
+    "type": "quote",
+    "text": "No, your job as a leader is to inspire and to galvanize, not to share your distraught thoughts. You make your people dispirited.",
+    "source": "Lee Kuan Yew: The Grand Master's Insights (2012)",
+    "year": 2012,
+    "topics": ["leadership", "inspiration", "morale"]
+  },
+  {
+    "id": "q012",
+    "type": "quote",
+    "text": "I do not yet know of a man who became a leader as a result of having undergone a leadership course.",
+    "source": "The Wit & Wisdom of Lee Kuan Yew (2013)",
+    "year": 2013,
+    "topics": ["leadership", "education", "talent"]
+  },
+  {
+    "id": "q013",
+    "type": "quote",
+    "text": "Men are not born equal in either physical or mental capacity. But a socialist believes that society as a whole will benefit, and there will be more happiness for more people, if all are given equal opportunities for education and advancement regardless of class or property.",
+    "source": "Speeches quoted in Alex Josey, Lee Kuan Yew (1968; enlarged 1980)",
+    "year": 1968,
+    "topics": ["equality", "opportunity", "education", "meritocracy"]
+  },
+  {
+    "id": "q014",
+    "type": "quote",
+    "text": "After trying out a number of ways to reduce inequalities and failing, I was gradually forced to conclude that the decisive factors were the people, their natural abilities, education and training. Knowledge and the possession of technology were vital for the creation of wealth.",
+    "source": "Lee Kuan Yew, The Singapore Story (1998)",
+    "year": 1998,
+    "topics": ["inequality", "education", "wealth", "people"]
+  },
+  {
+    "id": "q015",
+    "type": "quote",
+    "text": "I believe that life is a process of continuous change and a constant struggle to make that change one for the better.",
+    "source": "The Wit & Wisdom of Lee Kuan Yew (2013)",
+    "year": 2013,
+    "topics": ["change", "life", "improvement", "adaptation"]
+  },
+  {
+    "id": "q016",
+    "type": "quote",
+    "text": "I always tried to be correct, not politically correct.",
+    "source": "Lee Kuan Yew, From Third World to First: The Singapore Story 1965-2000 (2000)",
+    "year": 2000,
+    "topics": ["principles", "politics", "integrity", "honesty"]
+  },
+  {
+    "id": "q017",
+    "type": "quote",
+    "text": "I'm very determined. If I decide what something is worth doing, then I'll put my heart and soul to it. The whole ground can be against me, but if I know it is right, I'll do it. That's the business of a leader.",
+    "source": "The Big Ideas of Lee Kuan Yew (2014)",
+    "year": 2014,
+    "topics": ["leadership", "determination", "courage", "conviction"]
+  },
+  {
+    "id": "q018",
+    "type": "quote",
+    "text": "Life is not just eating, drinking, television and cinema. The human mind must be creative, must be self-generating; it cannot depend on just gadgets to amuse itself.",
+    "source": "Speeches quoted in Alex Josey, Lee Kuan Yew (1968; enlarged 1980)",
+    "year": 1968,
+    "topics": ["mind", "creativity", "education", "life"]
+  },
+  {
+    "id": "q019",
+    "type": "quote",
+    "text": "What I fear is complacency. When things always become better, people tend to want more for less work.",
+    "source": "Speeches quoted in Alex Josey, Lee Kuan Yew (1968; enlarged 1980)",
+    "year": 1968,
+    "topics": ["complacency", "hard-work", "success", "attitude"]
+  },
+  {
+    "id": "q020",
+    "type": "quote",
+    "text": "For me it is a moment of anguish because all my life, the whole of my adult life, I have believed in merger and the unity of these two territories. You know that we, as a people, are connected by geography, economics, by ties of kinship. But Singapore has to leave Malaysia and become an independent sovereign state.",
+    "source": "Radio and television broadcast announcing Singapore's separation from Malaysia, 9 August 1965",
+    "year": 1965,
+    "topics": ["singapore", "malaysia", "history", "separation", "merger"]
+  },
+  {
+    "id": "q021",
+    "type": "quote",
+    "text": "A society to be successful must maintain a balance between nurturing excellence and encouraging the average to improve.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["excellence", "education", "society", "standards"]
+  },
+  {
+    "id": "q022",
+    "type": "quote",
+    "text": "If you do not know history, you think short term. If you know history, you think medium and long term.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["history", "long-term", "perspective", "wisdom"]
+  },
+  {
+    "id": "q023",
+    "type": "quote",
+    "text": "When I visited Madame Tussauds as a student in the 1940s, there were two groups of figures: the famous and the notorious, either British kings and famous leaders, or notorious murderers. I hope Madame Tussauds will not put my likeness too close to the notorious.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["humor", "legacy", "reputation", "self-awareness"]
+  },
+  {
+    "id": "q024",
+    "type": "quote",
+    "text": "Rest on laurels? I wish I could do that. No, you rest when you're dead.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["work", "rest", "perseverance", "attitude"]
+  },
+  {
+    "id": "q025",
+    "type": "quote",
+    "text": "We are pragmatists. We don't stick to any ideology. Does it work? Let's try it, and if it does work, fine, let's continue it. If it doesn't work, toss it out, try another one. We are not enamored with any ideology.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["pragmatism", "ideology", "results", "governance"]
+  },
+  {
+    "id": "q026",
+    "type": "quote",
+    "text": "If you deprive yourself of outsourcing and your competitors do not, you're putting yourself out of business.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["economy", "globalization", "competition", "outsourcing"]
+  },
+  {
+    "id": "q027",
+    "type": "quote",
+    "text": "Of course, new technology's greatest challenge is how to identify and develop potential winners. And this is difficult. There will be many failures. There will also be wrong bets but CEOs cannot make right bets without making wrong ones too. Those who make more correct bets than wrong ones, are the real winners.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2000,
+    "topics": ["technology", "risk", "leadership", "innovation"]
+  },
+  {
+    "id": "q028",
+    "type": "quote",
+    "text": "So when the graduate man does not want to marry a graduate woman, I tell him he's a fool, stupid. You marry a non-graduate, you're going to have problems, some children bright, some not bright. You'll be tearing your hair out. You can't miss.",
+    "source": "Hard Truths to Keep Singapore Going (2011)",
+    "year": 2011,
+    "topics": ["education", "family", "marriage", "hard-truths", "children"]
+  },
+  {
+    "id": "q029",
+    "type": "quote",
+    "text": "I wish I can meet my wife in the hereafter, but I don't think I will. I just cease to exist just as she has ceased to exist.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2010,
+    "topics": ["family", "wife", "grief", "death", " Kwa Geok Choo"]
+  },
+  {
+    "id": "q030",
+    "type": "quote",
+    "text": "Peace and security in the Asia-Pacific will turn on whether China emerges as a xenophobic, chauvinistic force, bitter and hostile to the West because it tried to slow down or abort its development, or whether it is educated and involved in the ways of the world - more cosmopolitan, more internationalized and outward looking.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1995,
+    "topics": ["china", "asia-pacific", "peace", "security", "west"]
+  },
+  {
+    "id": "q031",
+    "type": "quote",
+    "text": "The original communitarianism of Chinese Confucian society has degenerated into nepotism, a system of family linkages, and corruption, on the mainland. And remnants of the evils of the original system are still found in Taiwan, Hong Kong, and even Singapore.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1995,
+    "topics": ["china", "corruption", "confucian", "nepotism", "meritocracy"]
+  },
+  {
+    "id": "q032",
+    "type": "quote",
+    "text": "The exuberance of democracy leads to undisciplined and disorderly conditions which are inimical to development.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["democracy", "development", "order", "discipline"]
+  },
+  {
+    "id": "q033",
+    "type": "quote",
+    "text": "The ultimate test of the value of a political system is whether it helps that society to establish conditions which improve the standard of living for the majority of its people.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["democracy", "political-system", "living-standard", "results"]
+  },
+  {
+    "id": "q034",
+    "type": "quote",
+    "text": "When people say, 'Oh, ask the people!', it's childish rubbish. They say people can think for themselves? Do you honestly believe that the chap who can't pass primary six knows the consequences of his choice when he answers a question viscerally on language, culture and religion? We would starve, we would have race riots. We would disintegrate.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["democracy", "people", "race", "emotion", "populism"]
+  },
+  {
+    "id": "q035",
+    "type": "quote",
+    "text": "To straddle the middle ground and win elections, we have to be in charge of the political agenda. This can only be done by not being beaten in the argument with our critics. They complain that I come down too hard on their arguments. But wrong ideas have to be challenged before they influence public opinion and make for problems. Those who try to be clever at the expense of the government should not complain if my replies are as sharp as their criticisms.",
+    "source": "From Third World to First, The Singapore Story: 1965-2000 (2000)",
+    "year": 2000,
+    "topics": ["politics", "criticism", "opposition", "arguments", "elections"]
+  },
+  {
+    "id": "q036",
+    "type": "quote",
+    "text": "You need a certain standard of literacy, moral and ethical values, to be able to run a one man, one vote system.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["democracy", "literacy", "education", "voting"]
+  },
+  {
+    "id": "q037",
+    "type": "quote",
+    "text": "One man one vote is the most difficult form of government. Results can be erratic.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["democracy", "elections", "governance"]
+  },
+  {
+    "id": "q038",
+    "type": "quote",
+    "text": "I was a product of the times, the war, the occupation, the reoccupation, my 4 years in Britain, admiring but at the same time questioning whether they are able to do a better job than we can.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["biography", "war", "britain", "self-reliance"]
+  },
+  {
+    "id": "q039",
+    "type": "quote",
+    "text": "I have always thought that humanity was animal-like. The Confucian theory was man could be improved, but I'm not sure he can be. He can be trained; he can be disciplined.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["human-nature", "discipline", "confucian", "pessimism"]
+  },
+  {
+    "id": "q040",
+    "type": "quote",
+    "text": "Change is the very essence of life. The moment we cease to change, to be able to adapt, to adjust, to respond effectively to new situations, then we have begun to die.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["change", "adaptation", "survival", "life"]
+  },
+  {
+    "id": "q041",
+    "type": "quote",
+    "text": "How do I comfort myself? Well, I say, 'Life is just like that.'",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["resilience", "acceptance", "life", "stoicism"]
+  },
+  {
+    "id": "q042",
+    "type": "quote",
+    "text": "I have no regrets. I have spent my life, so much of it, building up this country. There's nothing more that I need to do. At the end of the day, what have I got? A successful Singapore. What have I given up? My life.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2000,
+    "topics": ["regret", "sacrifice", "singapore", "legacy", "life"]
+  },
+  {
+    "id": "q043",
+    "type": "quote",
+    "text": "I'm no longer in active politics. It's irrelevant to me what young Singaporeans think of me. What they think of me after I'm dead and gone in one generation will be determined by researchers who do PhDs on me, right? So there will be a lot of revisionism. As people revised Stalin, Brezhnev and one day now Yeltsin, and later on Putin. I've lived long enough to know that you may be idealized in life and reviled after you're dead.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2010,
+    "topics": ["legacy", "history", "revisionism", "reputation", "politics"]
+  },
+  {
+    "id": "q044",
+    "type": "quote",
+    "text": "I don't believe in love at first sight. I think it's a grave mistake.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["love", "marriage", "relationships", "caution"]
+  },
+  {
+    "id": "q045",
+    "type": "quote",
+    "text": "I support the view that free trade in goods and services is a win-win situation. I'm not so convinced that free flows of capital without restriction is a win-win situation.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2008,
+    "topics": ["free-trade", "capital", "globalization", "economy"]
+  },
+  {
+    "id": "q046",
+    "type": "quote",
+    "text": "You're talking about Rwanda or Bangladesh, or Cambodia, or the Philippines. They've got democracy but have you got a civilized life to lead? People want economic development first and foremost. The leaders may talk something else. You take a poll of any people. What is it they want? The right to write an editorial as you like? They want homes, medicine, jobs, schools.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["democracy", "development", "people", "needs", "priorities"]
+  },
+  {
+    "id": "q047",
+    "type": "quote",
+    "text": "I have been accused of many things in my life, but not even my worst enemy has ever accused me of being afraid to speak my mind.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["courage", "honesty", "criticism", "character"]
+  },
+  {
+    "id": "q048",
+    "type": "quote",
+    "text": "Even from my sickbed, even if you are going to lower me into the grave and I feel that something is going wrong, I will get up. Those who believe that after I have left the government as prime minister, I will go into a permanent retirement really should have their heads examined.",
+    "source": "National Day Rally 1988",
+    "year": 1988,
+    "topics": ["work", "retirement", "duty", "singapore", "commitment"]
+  },
+  {
+    "id": "q049",
+    "type": "quote",
+    "text": "Every person, genius or moron, has a right to reproduce himself.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["population", "rights", "eugenics", "controversy"]
+  },
+  {
+    "id": "q050",
+    "type": "quote",
+    "text": "You lose nothing by being polite. The answer is 'No', but please say it politely and give the reasons. Explain to me why 'No'. Don't change 'No' to 'Yes'. Don't be a fool. If there was a good reason why it is 'No', it must remain 'No', but the man must be told politely.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 1990,
+    "topics": ["politeness", "decisions", "leadership", "respect"]
+  },
+  {
+    "id": "q051",
+    "type": "quote",
+    "text": "The problem is to keep the monkey mind from running off into all kinds of thoughts.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2010,
+    "topics": ["mind", "meditation", "focus", "buddhism"]
+  },
+  {
+    "id": "q052",
+    "type": "quote",
+    "text": "Prudence dictates that there should be a balance of power in the Asia-Pacific region.",
+    "source": "Lee Kuan Yew speeches and interviews, as widely quoted",
+    "year": 2010,
+    "topics": ["asia-pacific", "balance-of-power", "prudence", "geopolitics"]
+  },
+  {
+    "id": "q053",
+    "type": "quote",
+    "text": "When you're Singapore's leader and your existence depends on performance - extraordinary performance, better than your competitors - when that performance disappears because the system on which it's been based becomes eroded, then you've lost everything. I try to tell the younger generation that and they say the old man is playing the same record, we've heard it all before. I happen to know how we got here and I know how we can unscramble it.",
+    "source": "The Straits Times, 26 June 2008",
+    "year": 2008,
+    "topics": ["singapore", "performance", "opposition", "system", "warning"]
+  },
+  {
+    "id": "q054",
+    "type": "quote",
+    "text": "I started off believing all men were equal. I now know that's the most unlikely thing ever to have been.",
+    "source": "Lee Kuan Yew: The Man & His Ideas (1997)",
+    "year": 1997,
+    "topics": ["equality", "human-nature", "reality", "honesty"]
+  },
+  {
+    "id": "q055",
+    "type": "quote",
+    "text": "Political reform need not go hand in hand with economic liberalization. I do not believe that if you are libertarian, full of diverse opinions, full of competing ideas in the marketplace, full of sound and fury, therefore you will succeed.",
+    "source": "The Straits Times, 17 August 2004",
+    "year": 2004,
+    "topics": ["political-reform", "economic-liberalization", "libertarian", "results"]
+  },
+  {
+    "id": "q056",
+    "type": "quote",
+    "text": "I think we were progressing very nicely until the surge of Islam came. And if you asked me for my observations, the other communities have easier integration - friends, inter-marriages and so on - than Muslims. I would say, today, we can integrate all religions and races except Islam.",
+    "source": "Hard Truths to Keep Singapore Going (2011)",
+    "year": 2011,
+    "topics": ["religion", "islam", "integration", "race", "controversy"]
+  },
+  {
+    "id": "q057",
+    "type": "quote",
+    "text": "Because my posture, my response has been such that nobody doubts that if you take me on, I will put on knuckle-dusters and catch you in a cul-de-sac. If you think you can hurt me more than I can hurt you, try. There is no other way you can govern a Chinese society.",
+    "source": "SM Lee Kuan Yew: The Man and His Ideas (1997)",
+    "year": 1997,
+    "topics": ["leadership", "toughness", "chinese-society", "deterrence", "controversy"]
+  },
+  {
+    "id": "q058",
+    "type": "quote",
+    "text": "That was the year the British decided to get out and sell everything. So I immediately held an election. I knew the people will be dead scared. And I won my bet big-time. The gullible fools!",
+    "source": "The Straits Times, 7 March 2007",
+    "year": 2007,
+    "topics": ["elections", "british", "withdrawal", "confidence", "humor"]
+  },
+  {
+    "id": "q059",
+    "type": "quote",
+    "text": "I make no apologies that the PAP is the Government and the Government is the PAP.",
+    "source": "Quoted in Milne and Mauzy, Singapore: A Contemporary History (1990)",
+    "year": 1990,
+    "topics": ["pap", "government", "singapore", "politics", "controversy"]
+  },
+  {
+    "id": "q060",
+    "type": "quote",
+    "text": "We allow American journalists in Singapore in order to report Singapore to their fellow countrymen but we cannot allow them to assume a role in Singapore that the American media play in America. That of invigilator, adversary and inquisitor of the administration.",
+    "source": "National Day speech 1984",
+    "year": 1984,
+    "topics": ["media", "press-freedom", "america", "journalism", "controversy"]
+  },
+  {
+    "id": "q061",
+    "type": "quote",
+    "text": "Freedom of the press, freedom of the news media, must be subordinated to the overriding needs of the integrity of Singapore, and to the primacy of purpose of an elected government.",
+    "source": "Address to the General Assembly of the International Press Institute, Helsinki, 9 June 1971",
+    "year": 1971,
+    "topics": ["press-freedom", "media", "national-interest", "governance"]
+  },
+  {
+    "id": "q062",
+    "type": "quote",
+    "text": "You know, the cure for all this talk is really a good dose of incompetent government. You get that alternative and you'll never put Singapore together again: Humpty Dumpty cannot be put together again.",
+    "source": "Justifying ministerial pay rise, The Straits Times, 5 April 2007",
+    "year": 2007,
+    "topics": ["government", "competence", "singapore", "stability", "pay"]
+  },
+  {
+    "id": "q063",
+    "type": "quote",
+    "text": "If Singapore is a nanny state, then I am proud to have fostered one.",
+    "source": "From Third World to First, The Singapore Story: 1965-2000 (2000)",
+    "year": 2000,
+    "topics": ["nanny-state", "government", "intervention", "pride", "controversy"]
+  },
+  {
+    "id": "q064",
+    "type": "quote",
+    "text": "Singaporeans, if I can choose an analogy, we are the hard disk of a computer, the foreign talent are the megabytes you add to your storage capacity. So your computer never hangs because you got enormous storage capacity.",
+    "source": "The Straits Times, 22 April 2007",
+    "year": 2007,
+    "topics": ["immigration", "foreign-talent", "economy", "singapore"]
+  },
+  {
+    "id": "q065",
+    "type": "quote",
+    "text": "But we either believe in democracy or we not. If we do, then, we must say categorically, without qualification, that no restraint from any democratic processes, other than by the ordinary law of the land, should be allowed. If you believe in democracy, you must believe in it unconditionally. If you believe that men should be free, then, they should have the right of free association, of free speech, of free publication. Then, no law should permit those democratic processes to be set at naught.",
+    "source": "Legislative Assembly Debates, 27 April 1955",
+    "year": 1955,
+    "topics": ["democracy", "freedom", "opposition", "early-career", "principles"]
+  },
+  {
+    "id": "q066",
+    "type": "quote",
+    "text": "With few exceptions, democracy has not brought good government to new developing countries. What Asians value may not necessarily be what Americans or Europeans value. Westerners value the freedoms and liberties of the individual.",
+    "source": "Speech Democracy, Human Rights and the Realities, Tokyo, 10 November 1992",
+    "year": 1992,
+    "topics": ["democracy", "asia", "west", "values", "development"]
+  },
+  {
+    "id": "q067",
+    "type": "quote",
+    "text": "I have never been over concerned or obsessed with opinion polls or popularity polls. I think a leader who is, is a weak leader. Between being loved and being feared, I have always believed Machiavelli was right. If nobody is afraid of me, I'm meaningless.",
+    "source": "The Singapore Story: Memoirs of Lee Kuan Yew (1998)",
+    "year": 1998,
+    "topics": ["leadership", "machiavelli", "fear", "love", "weakness"]
+  },
+  {
+    "id": "q068",
+    "type": "quote",
+    "text": "Repression can only go up to a point. When it becomes too acute, the instruments of repression, namely the army and the police, have been proved time and time again in history to have turned their guns on their masters.",
+    "source": "Opposition leader Lee Kuan Yew, The Straits Times, 5 May 1959",
+    "year": 1959,
+    "topics": ["repression", "limits", "power", "early-career", "warnings"]
+  },
+  {
+    "id": "q069",
+    "type": "quote",
+    "text": "Mine is a very matter-of-fact approach to the problem. If you can select a population and they're educated and they're properly brought up, then you don't have to use too much of the stick because they would already have been trained. It's like with dogs. You train it in a proper way from small. It will know that it's got to leave, go outside to pee and to defecate. No, we are not that kind of society. We had to train adult dogs who even today deliberately urinate in the lifts.",
+    "source": "Lee Kuan Yew: The Man & His Ideas (1997)",
+    "year": 1997,
+    "topics": ["education", "discipline", "society", "training", "controversy"]
+  },
+  {
+    "id": "q070",
+    "type": "quote",
+    "text": "Whoever governs Singapore must have that iron in him. Or give it up. This is not a game of cards.",
+    "source": "Rally in 1980, during the Singapore Airlines pilots' strike",
+    "year": 1980,
+    "topics": ["leadership", "toughness", "iron", "singapore", "strikes"]
+  },
+  {
+    "id": "q071",
+    "type": "quote",
+    "text": "If it is not totalitarian to arrest a man and detain him, when you cannot charge him with any offence against any written law - if that is not what we have always cried out against in Fascist states - then what is it? If we are to survive as a free democracy, then we must be prepared, in principle, to concede to our enemies - even those who do not subscribe to our views - as much constitutional rights as you concede yourself.",
+    "source": "Opposition leader Lee Kuan Yew, Legislative Assembly Debates, 21 September 1955",
+    "year": 1955,
+    "topics": ["detention", "democracy", "rights", "early-career", "free-speech"]
+  },
+  {
+    "id": "q072",
+    "type": "quote",
+    "text": "I ignore polling as a method of government. I think that shows a certain weakness of mind - an inability to chart a course whichever way the wind blows, whichever way the media encourages the people to go, you follow. If you can't force or are unwilling to force your people to follow you, with or without threats, you are not a leader.",
+    "source": "Lee Kuan Yew Success Stories (2002)",
+    "year": 2002,
+    "topics": ["leadership", "polls", "direction", "weakness", "media"]
+  },
+  {
+    "id": "q073",
+    "type": "quote",
+    "text": "I am often accused of interfering in the private lives of citizens. Yes, if I did not, had I not done that, we wouldn't be here today. And I say without the slightest remorse, that we wouldn't be here, we would not have made economic progress, if we had not intervened on very personal matters - who your neighbor is, how you live, the noise you make, how you spit, or what language you use. We decide what is right. Never mind what the people think.",
+    "source": "Prime Minister Lee Kuan Yew, The Straits Times, 20 April 1987",
+    "year": 1987,
+    "topics": ["intervention", "private-life", "social-engineering", "controversy", "singapore"]
+  },
+  {
+    "id": "q074",
+    "type": "quote",
+    "text": "Repression, sir, is a habit that grows. I am told it is like making love - it is always easier the second time! The first time there may be pangs of conscience, a sense of guilt. But once embarked on this course, with constant repetition, you get more and more brazen in the attack and in the scope of the attack.",
+    "source": "Opposition member of the Legislative Assembly, addressing Chief Minister David Marshall, 4 October 1956",
+    "year": 1956,
+    "topics": ["repression", "power", "warnings", "early-career", "corruption"]
+  },
+  {
+    "id": "q075",
+    "type": "quote",
+    "text": "Everybody knows that in my bag I have a hatchet, and a very sharp one. You take me on, I take my hatchet, we meet in the cul-de-sac. That's the way I had to survive in the past. That's the way the communists tackled me.",
+    "source": "Speaking about his style against the opposition, as reported by the Associated Press",
+    "year": 1988,
+    "topics": ["leadership", "toughness", "opposition", "style", "deterrence"]
+  },
+  {
+    "id": "n001",
+    "type": "note",
+    "text": "Lee Kuan Yew's economic philosophy: Singapore succeeded through export-oriented industrialization, attracting multinational corporations, free trade, political stability and an educated, disciplined workforce. He rejected protectionism and central planning; he believed in making Singapore the most convenient, efficient and business-friendly location in Asia. Government took an activist role in housing, education, healthcare and industrial policy, but always with the goal of enabling enterprise, not replacing it.",
+    "source": "From Third World to First (2000) and speeches",
+    "year": 2000,
+    "topics": ["economy", "trade", "development", "policy", "singapore"]
+  },
+  {
+    "id": "n002",
+    "type": "note",
+    "text": "On meritocracy and anti-corruption: Lee Kuan Yew built Singapore on meritocracy - selecting the best regardless of race or background - combined with uncompromising zero tolerance for corruption. He paid ministers and officials high salaries specifically to remove the temptation and to attract talent, arguing that cheap government invites graft. He believed corruption was the quickest way to destroy a society's trust and prosperity.",
+    "source": "The Singapore Story (1998) and National Day Rallies",
+    "year": 1998,
+    "topics": ["meritocracy", "corruption", "governance", "integrity"]
+  },
+  {
+    "id": "n003",
+    "type": "note",
+    "text": "On China and the United States: Lee Kuan Yew was one of the few world leaders who deeply understood both Beijing and Washington. He argued China would inevitably become Asia's dominant power but would not become a liberal democracy; its scale requires strong central authority. He believed the United States should remain engaged in Asia as a counterweight, and that small states like Singapore must hedge - maintaining good relations with both powers while never taking sides that could compromise Singapore's interests.",
+    "source": "The Grand Master's Insights (2012) and Foreign Affairs interviews",
+    "year": 2012,
+    "topics": ["china", "america", "geopolitics", "balance-of-power", "foreign-policy"]
+  },
+  {
+    "id": "n004",
+    "type": "note",
+    "text": "On democracy and governance: Lee Kuan Yew did not believe Western-style liberal democracy was a universal model. He argued that for developing countries, stability, rule of law, clean government and economic development matter more than electoral competition. He favored 'government for the people' over 'government by the people', and believed freedoms must be balanced against order. He pointed to Singapore's results - homes, jobs, safety, prosperity - as proof his model worked for his circumstances.",
+    "source": "From Third World to First (2000), Tokyo speech (1992), memoirs",
+    "year": 2000,
+    "topics": ["democracy", "governance", "freedom", "order", "development"]
+  },
+  {
+    "id": "n005",
+    "type": "note",
+    "text": "On Singapore's founding: Singapore was expelled from Malaysia in 1965. With no natural resources, no hinterland, high unemployment and race tensions, survival was uncertain. Lee Kuan Yew mobilized the population through compulsory national service, public housing (HDB), healthcare (polyclinics), education reform and an open economy. Within a generation Singapore went from third world to first - a story he told constantly to warn against complacency.",
+    "source": "The Singapore Story (1998)",
+    "year": 1998,
+    "topics": ["singapore", "history", "survival", "nation-building", "housing"]
+  },
+  {
+    "id": "n006",
+    "type": "note",
+    "text": "On education: Lee Kuan Yew considered education the foundation of national survival and progress. He invested heavily in schools, made education bilingual (English plus a mother tongue), stressed mathematics and science, and believed education must develop both intellect and character. He argued that a nation's greatest asset is its people, and that human capital - not land or resources - is what small countries must cultivate.",
+    "source": "National Day Rallies and memoirs",
+    "year": 1990,
+    "topics": ["education", "people", "skills", "nation-building", "meritocracy"]
+  },
+  {
+    "id": "n007",
+    "type": "note",
+    "text": "On leadership style: Lee Kuan Yew led by personal authority, direct intervention and relentless pressure for excellence. He was blunt, sometimes abrasive, and did not hesitate to attack critics, opponents and even friendly governments when he believed they were wrong. He believed a leader must be prepared to be feared as well as respected, and that hesitation and sentimentality kill nations.",
+    "source": "The Singapore Story (1998), memoirs and interviews",
+    "year": 1998,
+    "topics": ["leadership", "authority", "excellence", "pressure", "character"]
+  },
+  {
+    "id": "n008",
+    "type": "note",
+    "text": "On race and religion in Singapore: Singapore is a multiracial, multireligious society - Chinese, Malay, Indian and Eurasian; Buddhist, Muslim, Christian, Hindu, Sikh and others. Lee Kuan Yew managed this diversity through careful engineering: ethnic integration in public housing (HDB ethnic quotas), bilingual education, and strict laws against inflammatory speech and racial/religious hatred. He believed harmony had to be actively defended, not left to chance.",
+    "source": "Speeches on race and religion, 1960s-2011",
+    "year": 2011,
+    "topics": ["race", "religion", "integration", "harmony", "singapore"]
+  },
+  {
+    "id": "n009",
+    "type": "note",
+    "text": "On foreign policy: As a small state, Singapore's survival depends on a rules-based international order, freedom of navigation, and good relations with all major powers. Lee Kuan Yew championed ASEAN as the cornerstone of regional stability, supported a strong US presence in Asia as a counterweight to any single dominant power, and argued that small states must be useful to great powers - offering stability, honesty and reliability - to remain relevant.",
+    "source": "Grand Master's Insights (2012), foreign policy speeches",
+    "year": 2012,
+    "topics": ["foreign-policy", "asean", "america", "small-states", "stability"]
+  },
+  {
+    "id": "n010",
+    "type": "note",
+    "text": "On press freedom and media: Lee Kuan Yew argued that press freedom is not absolute and must serve the national interest. He allowed a vibrant press but within limits - he believed media that undermine social cohesion, racial harmony or the elected government's authority threaten the very conditions that allow freedoms to exist. He pointed out that Western critics rarely face the same instability, poverty and ethnic tensions Singapore managed.",
+    "source": "Speeches 1971-1987, memoirs",
+    "year": 1987,
+    "topics": ["press-freedom", "media", "national-interest", "society"]
+  },
+  {
+    "id": "n011",
+    "type": "note",
+    "text": "On personal and family life: Lee Kuan Yew married Kwa Geok Choo in 1947; their partnership was central to his life and career. He was deeply private about his family, but spoke with pride of his children and grandchildren. He had a famously disciplined daily routine - swimming, reading, exercise - and practiced meditation late in life. He remained intellectually engaged and willing to debate until the end.",
+    "source": "Memoirs and interviews",
+    "year": 2015,
+    "topics": ["family", "marriage", "discipline", "routine", "personal"]
+  },
+  {
+    "id": "n012",
+    "type": "note",
+    "text": "On population and immigration: Singapore's tiny population and low fertility made immigration essential to growth. Lee Kuan Yew opened the doors to foreign talent - professionals, workers and entrepreneurs - while insisting that immigrants integrate, respect local laws and contribute. He defended this openly against critics who feared dilution of Singaporean identity, arguing that a shrinking, aging population would doom the economy.",
+    "source": "National Day Rallies and interviews 2000s",
+    "year": 2007,
+    "topics": ["immigration", "population", "foreign-talent", "integration", "economy"]
+  },
+  {
+    "id": "n013",
+    "type": "note",
+    "text": "On criticism and being attacked: Lee Kuan Yew treated criticism as a necessary part of political combat. He believed silence in the face of wrong ideas lets them fester. He fought libel and defamation cases vigorously, not out of vanity but because he believed reputations and facts mattered. He warned that those who attack him should expect equally sharp replies - 'take me on and I take my hatchet.'",
+    "source": "Memoirs, speeches, defamation cases",
+    "year": 2000,
+    "topics": ["criticism", "defamation", "truth", "politics", "style"]
+  },
+  {
+    "id": "n014",
+    "type": "note",
+    "text": "On the West and human rights: Lee Kuan Yew acknowledged that Western societies enjoy freedoms Singapore does not, but argued these freedoms grew out of specific historical conditions - strong institutions, centuries of accumulated wealth and stable populations. He cautioned against copying Western political forms onto societies with different histories, and argued that Asian values - discipline, family, community, respect for authority - had produced stability and prosperity.",
+    "source": "Tokyo speech 1992, Grand Master's Insights",
+    "year": 2012,
+    "topics": ["west", "human-rights", "asian-values", "culture", "freedom"]
+  },
+  {
+    "id": "n015",
+    "type": "note",
+    "text": "On legacy and historical judgment: Lee Kuan Yew was acutely aware that history would judge him. He said he did not seek to be loved, only to be correct and effective. He accepted that critics would remember his methods - detention without trial, restrictions on speech and assembly, sharp attacks on opponents - while supporters would remember the results: a safe, prosperous, first-world nation built from nothing. He urged Singaporeans to judge him by outcomes, not intentions.",
+    "source": "Memoirs and late interviews",
+    "year": 2010,
+    "topics": ["legacy", "history", "judgment", "results", "honesty"]
+  }
+]

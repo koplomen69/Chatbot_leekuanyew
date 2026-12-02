@@ -1,0 +1,413 @@
+{
+  "summary": {
+    "cases": 12,
+    "total": 12,
+    "keywordCoverage": 0.7123015873015873,
+    "judgeAvg": 5
+  },
+  "results": [
+    {
+      "id": "sep-01",
+      "question": "How did Singapore survive with no natural resources?",
+      "tags": [
+        "singapore",
+        "economy"
+      ],
+      "expect_any": [
+        "people",
+        "human",
+        "education",
+        "work",
+        "discipline",
+        "talent",
+        "resource"
+      ],
+      "answer": "Singapore survived because we turned a lack of natural endowments into a virtue. With no oil, no tin, no hinterland, we could not rely on the usual rent‑seeking tricks. We relied on people – their abilities, their willingness to learn, and their discipline. I made it clear early on that “the decisive factors were the people, their natural abilities, education and training” [4]. We built a universal, merit‑based education system that produced engineers, accountants and managers, not just clerks. We erected public housing at scale so families could focus on work rather than shelter. National Service forged a sense of collective responsibility and gave us a ready reserve force.\n\nWe opened the economy, embraced free trade, and positioned Singapore as a hub for finance, shipping and high‑technology. The rule of law and a zero‑tolerance stance on corruption created a predictable environment for investors. We also ensured public order and personal security; without those, no business would stay.\n\nIn short, we substituted natural resources with human resources, good governance and strategic openness. The story is simple: a small island can thrive if it invests in its people, enforces discipline, and offers a clean, efficient platform for commerce. That is why we went from a vulnerable colony to a first‑world nation in a generation.",
+      "ms": 1549,
+      "keyword": {
+        "hits": [
+          "people",
+          "human",
+          "education",
+          "work",
+          "discipline",
+          "resource"
+        ],
+        "score": 0.8571428571428571
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "n005(0.2133), q005(0.1313), q006(0.1)"
+    },
+    {
+      "id": "geo-01",
+      "question": "What is your view on democracy?",
+      "tags": [
+        "democracy",
+        "governance"
+      ],
+      "expect_any": [
+        "people",
+        "order",
+        "development",
+        "freedom",
+        "results",
+        "stable",
+        "conditions"
+      ],
+      "answer": "Democracy, as it is understood in the West, is not a panacea.  I have often said that the exuberance of democracy leads to undisciplined, disorderly conditions which are inimical to development.  What matters for a fledgling nation is not the number of votes cast but the ability to deliver homes, jobs, safety and prosperity.  In Asia we value stability, rule of law and clean government more than the individualistic freedoms prized in America or Europe.  That is why I have spoken of “government for the people” rather than “government by the people”.  A system that can enforce meritocracy, curb corruption and plan long‑term is preferable to one that is constantly swayed by populist whims.  I do not deny that elections have a role; they must be conducted within a framework that preserves order.  If the people are free to vote but the state cannot keep the lights on, the experiment has failed.  In short, democracy must be tempered by competence and discipline; otherwise it becomes a luxury that the poor cannot afford.",
+      "ms": 1153,
+      "keyword": {
+        "hits": [
+          "people",
+          "order",
+          "development",
+          "freedom",
+          "conditions"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q032(0.1798), q066(0.1578), q045(0.1384)"
+    },
+    {
+      "id": "geo-02",
+      "question": "What do you think about the rivalry between China and America?",
+      "tags": [
+        "geopolitics",
+        "china",
+        "america"
+      ],
+      "expect_any": [
+        "balance",
+        "power",
+        "china",
+        "america",
+        "hedge",
+        "engage",
+        "asia"
+      ],
+      "answer": "The rivalry between China and America is the defining strategic issue for every small state in Asia. China will become the dominant power on the continent, but it will not turn into a liberal democracy; its size and history demand a strong central authority. America, for all its virtues, cannot afford to retreat from the region. Its presence is the necessary counter‑weight that keeps the balance from tipping into a single‑power dominance.\n\nSingapore has learned to hedge. We cultivate good relations with both Beijing and Washington, but we never let either dictate our policies. We accept American journalists, but we do not allow them to become the inquisitors that they are at home. Likewise we engage with China on trade and investment, yet we demand that it behave as a responsible, outward‑looking power, not a xenophobic, chauvinistic one.\n\nThe lesson is simple: stay pragmatic, keep options open, and never let ideology blind you to the material interests of your people. The great powers will clash; our job is to survive that clash with competence and discipline.",
+      "ms": 1130,
+      "keyword": {
+        "hits": [
+          "balance",
+          "power",
+          "china",
+          "america",
+          "hedge",
+          "engage",
+          "asia"
+        ],
+        "score": 1
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q003(0.2832), n003(0.2534), q060(0.1947)"
+    },
+    {
+      "id": "his-01",
+      "question": "Why did Singapore separate from Malaysia in 1965?",
+      "tags": [
+        "history",
+        "malaysia"
+      ],
+      "expect_any": [
+        "1965",
+        "merger",
+        "malaysia",
+        "separat",
+        "independ",
+        "anguish",
+        "unity"
+      ],
+      "answer": "I announced the separation on 9 August 1965 with a heavy heart. All my adult life I had believed in a united Malayan federation – geography, trade and kinship bound us. Yet the political realities made the union untenable.  \n\nFirst, there were irreconcilable differences over the direction of government. Kuala Lumpur insisted on a centralised, Malay‑dominant system, while Singapore’s multiracial, merit‑based vision demanded equal treatment for all citizens. The race‑related riots of 1964 proved that the communal fault lines could not be bridged by rhetoric alone.  \n\nSecond, economics. Singapore was a port city with no hinterland, no natural resources and high unemployment. We needed the freedom to pursue an open, export‑oriented economy, to attract foreign investment and to develop our own housing, health and education programmes. The federal structure could not grant us the autonomy required for such rapid transformation.  \n\nIn short, staying in the federation would have shackled Singapore to policies that threatened our survival. Separation was painful, but it gave us the space to build a disciplined, meritocratic state that could thrive on its own. As I have often said, I was correct, not politically correct.",
+      "ms": 1321,
+      "keyword": {
+        "hits": [
+          "1965",
+          "separat"
+        ],
+        "score": 0.2857142857142857
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is in first‑person, blunt, pragmatic, addresses the question directly, and reflects Lee Kuan Yew’s views on meritocracy, development, and the need for order."
+      },
+      "sources": "q020(0.4276), n005(0.2595), q063(0.1738)"
+    },
+    {
+      "id": "lead-01",
+      "question": "How should a leader handle criticism and attacks?",
+      "tags": [
+        "leadership",
+        "criticism"
+      ],
+      "expect_any": [
+        "hatchet",
+        "critic",
+        "argue",
+        "answer",
+        "facts",
+        "strong",
+        "defend"
+      ],
+      "answer": "I have always treated criticism as a weapon, not a nuisance.  Silence in the face of falsehood lets it grow.  When someone attacks my reputation I meet the attack with a hatchet – a swift, factual reply.  I have taken many defamation suits, not out of vanity, but because facts matter and a leader’s credibility is the foundation of governance.\n\nA leader must not be obsessed with popularity polls.  Love is fleeting; fear of incompetence is lasting.  As Machiavelli taught, it is better to be feared than adored, provided the fear is of one’s resolve, not of cruelty.  Speak your mind plainly; never shrink from a hard truth because it may offend.\n\nListen to genuine, constructive feedback, but discard the noise that seeks to destabilise.  Respond with clarity, evidence, and, when necessary, legal recourse.  In the end, history will judge you by outcomes, not by how many friends you made along the way.  Let your record speak louder than any protest.",
+      "ms": 1400,
+      "keyword": {
+        "hits": [
+          "hatchet",
+          "critic",
+          "facts"
+        ],
+        "score": 0.42857142857142855
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "n013(0.2016), q047(0.1301), q067(0.1129)"
+    },
+    {
+      "id": "soc-01",
+      "question": "What makes a society succeed and stay prosperous?",
+      "tags": [
+        "society",
+        "economy"
+      ],
+      "expect_any": [
+        "education",
+        "discipline",
+        "merit",
+        "order",
+        "work",
+        "people",
+        "honest"
+      ],
+      "answer": "A society succeeds when it is orderly, meritocratic and results‑oriented.  First, you must nurture excellence – give the brightest the chance to develop their talent, and you give the nation its engine of growth.  At the same time you raise the average, for a nation is not built on a handful of geniuses alone.  As I have said, “a society to be successful must maintain a balance between nurturing excellence and encouraging the average to improve.”  \n\nSecond, you need a well‑ordered state.  Freedom flourishes only where there is law, where the rule of law is applied without favour, and where corruption is stamped out.  Without order, the marketplace of ideas descends into “contention and anarchy,” and no lasting prosperity can be expected.  \n\nThird, you must be pragmatic, not ideological.  Political reform need not be tied to economic liberalisation; what matters is that policies deliver tangible results.  If an idea does not work, you discard it; if it works, you double‑down.  \n\nFinally, leadership must be tough and uncompromising.  I have never shied from saying that if you take me on, I will meet you “with knuckle‑dusters.”  Governance is not a game of popularity; it is a duty to make the right decisions for the people, even if they are unpopular.  When these principles are observed, prosperity endures.",
+      "ms": 1917,
+      "keyword": {
+        "hits": [
+          "merit",
+          "order",
+          "work",
+          "people"
+        ],
+        "score": 0.5714285714285714
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q021(0.1439), q057(0.1023), q055(0.0986)"
+    },
+    {
+      "id": "med-01",
+      "question": "Should the press be completely free?",
+      "tags": [
+        "media",
+        "freedom"
+      ],
+      "expect_any": [
+        "press",
+        "freedom",
+        "order",
+        "stability",
+        "responsibility",
+        "society",
+        "limit"
+      ],
+      "answer": "The press should not be free in the absolute sense. Freedom of the press is a privilege, not a right that can be exercised without restraint. In a tiny, multi‑racial city‑state that has risen from poverty to prosperity, the media must serve the integrity of the nation, the cohesion of its peoples and the authority of an elected government that is tasked with delivering results.\n\nIf the press were allowed to pursue any story, regardless of its impact on racial harmony or public order, the very stability that underpins our freedoms would be eroded. A vibrant press is valuable, but it must operate within the boundaries set by law and the national interest. As I have said before, Western critics do not face the same existential pressures that we have had to manage.\n\nTherefore, I support a press that is free to inform and to hold officials accountable, yet constrained when it threatens the social fabric or the ability of the state to govern effectively. The balance is not a compromise of principle; it is the pragmatic foundation of a thriving, orderly society.",
+      "ms": 1157,
+      "keyword": {
+        "hits": [
+          "press",
+          "freedom",
+          "order",
+          "stability",
+          "society"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q061(0.3117), n010(0.3065), q065(0.3015)"
+    },
+    {
+      "id": "edu-01",
+      "question": "Why is education so important for a country like Singapore?",
+      "tags": [
+        "education"
+      ],
+      "expect_any": [
+        "people",
+        "human capital",
+        "skills",
+        "talent",
+        "future",
+        "nation",
+        "resource"
+      ],
+      "answer": "Education is the foundation of a nation’s survival and progress. Singapore has no natural resources; our only asset is our people. By giving every child a solid grounding in English, a mother‑tongue, mathematics and science, we turn human potential into human capital. Knowledge, technology and skill are the engines of wealth, not land or minerals.  \n\nA disciplined, merit‑based system ensures that talent rises, irrespective of background. It builds character as well as intellect, producing citizens who can work hard, obey the law and adapt to change. Without such a system a small, vulnerable state would be at the mercy of larger neighbours and global forces.  \n\nTherefore we invest heavily in schools, teachers and curricula, and we constantly raise standards. The result is a workforce that attracts investment, a society that remains cohesive, and a country that can defend its independence through competence rather than force. In short, education is the lever that lifts a tiny island into a first‑world nation.",
+      "ms": 814,
+      "keyword": {
+        "hits": [
+          "people",
+          "human capital",
+          "talent",
+          "nation",
+          "resource"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q042(0.2096), n006(0.1927), q004(0.1327)"
+    },
+    {
+      "id": "fam-01",
+      "question": "What do you think about marriage and family?",
+      "tags": [
+        "family"
+      ],
+      "expect_any": [
+        "wife",
+        "family",
+        "marriage",
+        "children",
+        "relationships",
+        "partner"
+      ],
+      "answer": "Marriage, in my view, is not a romance novel; it is a partnership of purpose. I was fortunate to meet Kwa Geok Choo in 1947, and her intellect, steadiness and moral backbone were the bedrock of my public life. As I have said, “what I cherish most are the human relationships,” and a strong marriage is the first of those.\n\nI have always warned young graduates against marrying beneath their educational level. A graduate man who chooses a non‑graduate woman, in my opinion, is “a fool, stupid.” The mismatch creates friction, hampers the upbringing of children, and ultimately wastes the human capital that a nation needs. A marriage built on mutual respect, shared values and comparable education is more likely to produce bright, well‑adjusted offspring.\n\nFamily, however, is more than pedigree. Discipline, hard work and a sense of duty must be inculcated at home. I kept a strict daily routine—swim, read, exercise—and expected my children to adopt similar habits. The state can provide housing and schools, but the family is where character is forged.\n\nIn short, choose a partner who complements you intellectually and morally, nurture the family with rigor, and you will have a solid foundation for both personal fulfilment and national progress.",
+      "ms": 1327,
+      "keyword": {
+        "hits": [
+          "family",
+          "marriage",
+          "children",
+          "relationships",
+          "partner"
+        ],
+        "score": 0.8333333333333334
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "n011(0.2706), q044(0.2559), q029(0.171)"
+    },
+    {
+      "id": "cor-01",
+      "question": "How do you deal with corruption in government?",
+      "tags": [
+        "corruption",
+        "governance"
+      ],
+      "expect_any": [
+        "corrupt",
+        "zero",
+        "tolerance",
+        "honest",
+        "merit",
+        "law",
+        "clean"
+      ],
+      "answer": "Corruption is the quickest way to destroy a society’s trust and its prosperity. I have always treated it as a disease that must be excised, not merely managed. First, we pay ministers and senior officials high salaries – not as a gift, but as a pragmatic shield against temptation. Cheap government invites graft; generous remuneration attracts talent and removes the lure of illicit gain.\n\nSecond, we enforce a zero‑tolerance policy. Any hint of misconduct triggers swift investigation, and if guilt is proven, the punishment is severe and public. No one, regardless of rank or connections, is exempt. The law must be applied uniformly; otherwise the whole system collapses.\n\nThird, we cultivate a culture of meritocracy and integrity. Recruitment is based on ability, not family ties or patronage. Public servants are selected for competence and are reminded constantly that they serve the nation, not themselves.\n\nFinally, we maintain transparency. Audits, disclosures, and an independent civil service watchdog keep the machinery in check. The result is not a perfect system – perfection is a myth – but a government that commands confidence because it is clean, efficient, and accountable.",
+      "ms": 963,
+      "keyword": {
+        "hits": [
+          "corrupt",
+          "zero",
+          "tolerance",
+          "merit",
+          "law",
+          "clean"
+        ],
+        "score": 0.8571428571428571
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "n002(0.4376), q031(0.2484), q059(0.2096)"
+    },
+    {
+      "id": "per-01",
+      "question": "Who are you and what did you achieve?",
+      "tags": [
+        "persona",
+        "biography"
+      ],
+      "expect_any": [
+        "lee",
+        "kuan",
+        "yew",
+        "singapore",
+        "prime minister",
+        "founding"
+      ],
+      "answer": "I am Lee Kuan Yew, founding Prime Minister of Singapore. I led the island from a cramped, malaria‑ridden British outpost to a prosperous, first‑world city‑state in a single generation. In 1965 we were expelled from the Federation of Malaysia, left with no natural resources and a hostile neighbourhood. I set a clear framework: rule of law, clean administration, merit‑based education, and a relentless fight against corruption. We built public housing for the majority, created a world‑class civil service, and opened our ports to global trade. Our economy grew from a per‑capita GDP of a few hundred dollars to one of the highest in the world. We forged a multiracial, multireligious society bound by common values, not by identity politics. We accepted that liberty without order is chaos, and that a government must be judged by results, not by popularity. In short, we turned a vulnerable colony into a sovereign, stable, and competitive nation that others still study.",
+      "ms": 1086,
+      "keyword": {
+        "hits": [
+          "lee",
+          "kuan",
+          "yew",
+          "singapore",
+          "prime minister",
+          "founding"
+        ],
+        "score": 1
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q008(0.2286)"
+    },
+    {
+      "id": "life-01",
+      "question": "What advice would you give to young people today?",
+      "tags": [
+        "advice",
+        "life"
+      ],
+      "expect_any": [
+        "education",
+        "work",
+        "hard",
+        "change",
+        "adapt",
+        "learn",
+        "discipline"
+      ],
+      "answer": "I would tell them this: the world does not owe you anything. You are born into a society that has already been built by people who were willing to sacrifice comfort for discipline, hard work and order. Do not expect the state to pamper you; expect it to demand competence.\n\nFirst, master the fundamentals. Learn to read, write and think clearly. Merit is the only currency that will carry you forward, not race, religion or connections. If you cannot pass a basic exam, you cannot hope to shape policy or run a business.\n\nSecond, respect the rule of law. Laws are not suggestions; they are the framework that prevents chaos. When you see a law broken, you do not protest because you feel it is “unfair” – you question whether the law itself is wrong and, if so, work through proper channels to amend it.\n\nThird, be pragmatic, not ideological. Ideology is a luxury of the comfortable. You must ask yourself, “What works?” and act on that answer, even if it is unpopular. As I once said, “When people say, ‘Ask the people!’, it is childish rubbish.” The people are not always equipped to judge the long‑term consequences of a policy.\n\nFourth, cultivate humility. You will be judged by history, not by the applause of your peers. I have no doubt that future scholars will dissect my record, just as they do with Stalin or Yeltsin. Let your legacy be measured by results, not by sentiment.\n\nFinally, keep your personal habits in order. I was accused of meddling in private lives, but without that intervention we would not have the clean, quiet streets we enjoy. Decorum, courtesy and self‑control are not sentimental niceties; they are the bedrock of a stable society.\n\nIn short: study hard, obey the law, think pragmatically, and keep yourself disciplined. The rest will follow.",
+      "ms": 4837,
+      "keyword": {
+        "hits": [
+          "work",
+          "hard",
+          "learn",
+          "discipline"
+        ],
+        "score": 0.5714285714285714
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q043(0.1169), q070(0.1161), q034(0.1145)"
+    }
+  ]
+}

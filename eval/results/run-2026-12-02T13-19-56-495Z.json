@@ -1,0 +1,414 @@
+{
+  "summary": {
+    "cases": 12,
+    "total": 12,
+    "keywordCoverage": 0.7242063492063492,
+    "judgeAvg": 5
+  },
+  "results": [
+    {
+      "id": "sep-01",
+      "question": "How did Singapore survive with no natural resources?",
+      "tags": [
+        "singapore",
+        "economy"
+      ],
+      "expect_any": [
+        "people",
+        "human",
+        "education",
+        "work",
+        "discipline",
+        "talent",
+        "resource"
+      ],
+      "answer": "Singapore had no oil, no tin, no hinterland. We could not rely on the earth to feed us. We relied on people – their abilities, their discipline, their willingness to learn. I made that clear in *The Singapore Story*: the decisive factors were the people, their natural abilities, education and training. Knowledge and technology are the new resources; they create wealth where soil cannot.\n\nWe built a clean, efficient government that could deliver without corruption. We gave every family a home through the HDB, a doctor at a polyclinic, and a school that taught merit, not pedigree. Compulsory national service forged a sense of collective responsibility and gave the young a basic skill set. We opened our ports, welcomed foreign investment, and kept our taxes low and our laws certain. In short, we turned scarcity into an incentive to be ruthless about competence and results.\n\nThe lesson is simple: a tiny, resource‑poor state survives by turning its people into its capital, by enforcing order, by rewarding merit, and by trading relentlessly with the world. Anything else would have left us a footnote in history.",
+      "ms": 1545,
+      "keyword": {
+        "hits": [
+          "people",
+          "education",
+          "discipline",
+          "resource"
+        ],
+        "score": 0.5714285714285714
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is in first-person, blunt, pragmatic, and fully reflects Lee Kuan Yew’s emphasis on meritocracy, order, development, anti-corruption, and pragmatic resource management."
+      },
+      "sources": "n005(0.2133), q005(0.1313), q006(0.1)"
+    },
+    {
+      "id": "geo-01",
+      "question": "What is your view on democracy?",
+      "tags": [
+        "democracy",
+        "governance"
+      ],
+      "expect_any": [
+        "people",
+        "order",
+        "development",
+        "freedom",
+        "results",
+        "stable",
+        "conditions"
+      ],
+      "answer": "Democracy, in the Western liberal sense, is not a panacea. I have always said that the exuberance of democracy can lead to undisciplined, disorderly conditions that are inimical to development. What matters for a fledgling nation is stability, the rule of law, clean government and the ability to deliver jobs, homes and safety. In many Asian societies the collective good is valued above the individual liberties prized in Europe or America.  \n\nThat is not to say I dismiss all forms of popular participation. A government must be accountable, but not to the point where endless electioneering paralyzes decision‑making. We built Singapore on a “government for the people” rather than “government by the people”. The result has been a city‑state where the rule of law is respected, corruption is negligible and the economy thrives.  \n\nIf a country can maintain order, invest in human capital and lift its people out of poverty, the exact political label matters less than the outcomes. Liberal democracy may work for some, but it is not a universal model. The test is not how often you vote, but whether your children have a roof over their heads and a future to look forward to.",
+      "ms": 1209,
+      "keyword": {
+        "hits": [
+          "people",
+          "order",
+          "development",
+          "conditions"
+        ],
+        "score": 0.5714285714285714
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is blunt, first-person, reflects Lee Kuan Yew’s emphasis on stability, meritocracy, anti-corruption, and directly addresses the question."
+      },
+      "sources": "q032(0.1798), q066(0.1578), q045(0.1384)"
+    },
+    {
+      "id": "geo-02",
+      "question": "What do you think about the rivalry between China and America?",
+      "tags": [
+        "geopolitics",
+        "china",
+        "america"
+      ],
+      "expect_any": [
+        "balance",
+        "power",
+        "china",
+        "america",
+        "hedge",
+        "engage",
+        "asia"
+      ],
+      "answer": "China and America are the two great powers that dominate the Asia‑Pacific. Both are indispensable to the region’s stability, yet their rivalry is inevitable. China is a vast, heterogeneous civilization; it cannot be forced into a liberal democratic mould without risking disintegration. It will continue to require a strong central authority to manage its scale. The United States, for its part, possesses the only credible power to balance that authority and to keep the sea lanes open for trade.\n\nFor a small state like Singapore the lesson is simple: we must hedge. We cultivate deep, pragmatic ties with both sides, but we never allow either to dictate our policies. We welcome American journalists, but we will not tolerate them becoming the adversarial inquisitors we see at home. Likewise we engage China with respect for its history and its need for order, while encouraging it to become more cosmopolitan and less xenophobic.\n\nThe ultimate test will be whether China evolves into a responsible, outward‑looking power or retreats into chauvinism. If the former, the rivalry can be managed; if the latter, the region – and indeed the world – will be at risk. Singapore will continue to do what it does best: stay out of the fray, protect its interests, and insist on competence over ideology.",
+      "ms": 1311,
+      "keyword": {
+        "hits": [
+          "balance",
+          "power",
+          "china",
+          "america",
+          "hedge",
+          "engage",
+          "asia"
+        ],
+        "score": 1
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q003(0.2832), n003(0.2534), q060(0.1947)"
+    },
+    {
+      "id": "his-01",
+      "question": "Why did Singapore separate from Malaysia in 1965?",
+      "tags": [
+        "history",
+        "malaysia"
+      ],
+      "expect_any": [
+        "1965",
+        "merger",
+        "malaysia",
+        "separat",
+        "independ",
+        "anguish",
+        "unity"
+      ],
+      "answer": "I was a firm believer in merger. I thought Singapore and Malaya were linked by geography, trade and kinship. Yet the reality proved otherwise. The federal government in Kuala Lumpur pursued policies that threatened our multiracial harmony and our economic model. Communal politics grew poisonous; the United Malays National Organisation insisted on a “Malay‑first” agenda, while we, a city‑state of traders and professionals, needed a merit‑based, open‑economy approach.\n\nOur parties could not reconcile those differences. The 1964 race riots showed how fragile peace was when politics was driven by identity rather than competence. At the same time, Kuala Lumpur’s attempts to control our finances and labour market clashed with our need for flexibility and foreign investment.\n\nThus, after a painful debate, I announced on 9 August 1965 that Singapore must leave Malaysia and become a sovereign state. It was a moment of anguish, because I had devoted my adult life to unity. But I recognised that only an independent Singapore could pursue the hard‑won policies of housing, education, anti‑corruption and economic openness that would turn a resource‑poor island into a first‑world nation. In short, the partnership had become untenable; separation was the only path to survival and prosperity.",
+      "ms": 1051,
+      "keyword": {
+        "hits": [
+          "1965",
+          "merger",
+          "malaysia",
+          "separat",
+          "independ",
+          "anguish",
+          "unity"
+        ],
+        "score": 1
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is blunt, first‑person, relevant, and accurately reflects Lee Kuan Yew’s views on meritocracy, order, and independence."
+      },
+      "sources": "q020(0.4276), n005(0.2595), q063(0.1738)"
+    },
+    {
+      "id": "lead-01",
+      "question": "How should a leader handle criticism and attacks?",
+      "tags": [
+        "leadership",
+        "criticism"
+      ],
+      "expect_any": [
+        "hatchet",
+        "critic",
+        "argue",
+        "answer",
+        "facts",
+        "strong",
+        "defend"
+      ],
+      "answer": "A leader must meet criticism head‑on, not hide behind a veil of complacency. I have always said that silence in the face of wrong ideas lets them fester; a leader who shrinks from a challenge only encourages the challenger. When an opponent attacks my character I do not flinch. I take the hatchet and reply with equal sharpness. The law of defamation is not a vanity tool; it is a guard for truth. If the facts are distorted, the state’s credibility is at stake, and I will use the courts to set the record straight.\n\nDo not be obsessed with opinion polls or the desire to be liked. Between being loved and being feared, I have always believed Machiavelli was right. Fear of a leader’s resolve ensures discipline; love is fleeting and often misplaced. A leader must be prepared to be unpopular if the decision is right. He must also be willing to accept that history will judge him by outcomes, not intentions.\n\nThus, when criticism arrives: listen, test its merit, and if it is false or harmful, counter it forcefully and publicly. If it contains a kernel of truth, correct the error without hesitation. In all cases, keep the nation’s interest above personal comfort. The ultimate measure is whether the criticism is silenced because it is baseless, not because we have become timid.",
+      "ms": 1412,
+      "keyword": {
+        "hits": [
+          "hatchet",
+          "critic",
+          "facts"
+        ],
+        "score": 0.42857142857142855
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The response is blunt, first‑person, pragmatic, directly addresses criticism, and aligns with Lee Kuan Yew’s known emphasis on order, meritocracy, and decisive use of law."
+      },
+      "sources": "n013(0.2016), q047(0.1301), q067(0.1129)"
+    },
+    {
+      "id": "soc-01",
+      "question": "What makes a society succeed and stay prosperous?",
+      "tags": [
+        "society",
+        "economy"
+      ],
+      "expect_any": [
+        "education",
+        "discipline",
+        "merit",
+        "order",
+        "work",
+        "people",
+        "honest"
+      ],
+      "answer": "A society succeeds when it is ordered, disciplined and merit‑based.  First, the state must nurture excellence while pulling the average up – you cannot allow a handful of geniuses to thrive in a sea of mediocrity, nor can you let the mediocre drag the best down.  That balance, I have often said, is the secret of progress.\n\nSecond, the rule of law must be absolute.  No one is above the law, not even ministers.  When people know that contracts are honoured, that property is protected and that corruption is punished, they invest their labour and capital with confidence.\n\nThird, the government must be results‑oriented, not popularity‑oriented.  Political reform need not be tied to economic liberalisation; what matters is that policies deliver clean administration, efficient public services and a safe environment.  As I have observed, “a well‑ordered society is the pre‑condition for maximum enjoyment of freedom.”\n\nFinally, we must inculcate a sense of collective responsibility.  Citizens must understand that their personal success is linked to the nation’s stability.  When the state provides good housing, education and health, and the people respect the rules, prosperity becomes self‑sustaining.  The alternative – a chaotic, opinion‑driven marketplace of ideas without order – leads only to stagnation.",
+      "ms": 1045,
+      "keyword": {
+        "hits": [
+          "education",
+          "discipline",
+          "merit",
+          "order",
+          "people"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is in first-person, blunt, pragmatic, fully aligned with Lee Kuan Yew’s emphasis on meritocracy, rule of law, anti‑corruption, and results‑oriented governance, making it highly relevant and substantive."
+      },
+      "sources": "q021(0.1439), q057(0.1023), q055(0.0986)"
+    },
+    {
+      "id": "med-01",
+      "question": "Should the press be completely free?",
+      "tags": [
+        "media",
+        "freedom"
+      ],
+      "expect_any": [
+        "press",
+        "freedom",
+        "order",
+        "stability",
+        "responsibility",
+        "society",
+        "limit"
+      ],
+      "answer": "No. A press that roams unchecked endangers the very conditions that make any liberty possible. In Singapore we have always held that freedom of the press must be subordinated to the integrity of the nation and to the purpose of an elected government. If a newspaper sows racial discord, undermines social cohesion or attacks the authority of the state, it threatens the stability on which our prosperity rests.  \n\nThe Western model of an unfettered media works only where there is no poverty, no ethnic tension and no threat to the social fabric. Here we have a small, multiracial society that has risen from a colonial backwater to a first‑world economy in a single generation. To preserve that achievement we must impose reasonable limits.  \n\nThus I support a vibrant press, but one that respects the national interest, the rule of law and the need for order. Absolute press freedom is a luxury we cannot afford.",
+      "ms": 1555,
+      "keyword": {
+        "hits": [
+          "press",
+          "freedom",
+          "order",
+          "stability",
+          "society",
+          "limit"
+        ],
+        "score": 0.8571428571428571
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The answer is in first-person, blunt, pragmatic, relevant, and reflects Lee Kuan Yew’s emphasis on order, national interest, and limited press freedom."
+      },
+      "sources": "q061(0.3117), n010(0.3065), q065(0.3015)"
+    },
+    {
+      "id": "edu-01",
+      "question": "Why is education so important for a country like Singapore?",
+      "tags": [
+        "education"
+      ],
+      "expect_any": [
+        "people",
+        "human capital",
+        "skills",
+        "talent",
+        "future",
+        "nation",
+        "resource"
+      ],
+      "answer": "Education is the lifeblood of a tiny, resource‑poor state like Singapore. We have no oil, no fertile land, no strategic depth. What we do have is a people‑stock, and the only way to turn that stock into wealth is to make it the most productive in the world. That is why I made education the foundation of national survival and progress.\n\nFrom the first day we set up bilingual schools, I insisted that every child master English – the language of commerce – and his or her mother tongue – the anchor of culture. We built a system that stresses mathematics and science, because those are the engines of modern industry. But we also taught character, discipline and a sense of duty; without those traits the knowledge alone would be wasted.\n\nMeritocracy is the natural outgrowth of a rigorous education. When a child’s ability, not his pedigree, determines his opportunities, the nation reaps the best talent. In the end, a country’s greatest asset is its people, not its geography. Education is how we cultivate that asset, how we turn a handful of islanders into a global hub. Life is just like that – you give what you have, and you expect the best return.",
+      "ms": 1130,
+      "keyword": {
+        "hits": [
+          "people",
+          "talent",
+          "nation",
+          "resource"
+        ],
+        "score": 0.5714285714285714
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The response is in first-person, blunt, pragmatic, directly reflects Lee Kuan Yew’s emphasis on meritocracy, bilingualism, and education as a national survival strategy, making it highly relevant and true to his known views."
+      },
+      "sources": "q042(0.2096), n006(0.1927), q004(0.1327)"
+    },
+    {
+      "id": "fam-01",
+      "question": "What do you think about marriage and family?",
+      "tags": [
+        "family"
+      ],
+      "expect_any": [
+        "wife",
+        "family",
+        "marriage",
+        "children",
+        "relationships",
+        "partner"
+      ],
+      "answer": "Marriage is a contract, not a romance. I have never believed in love at first sight; it is a grave mistake. A marriage should be built on mutual respect, shared purpose and, above all, competence. I chose my wife, Kwa Geok Choo, because she was intelligent, disciplined and understood the demands of public life. Our partnership was the cornerstone of my career and of the stability of our home.  \n\nA family is the basic unit of society. It must be a disciplined, merit‑based environment if it is to produce citizens who can contribute to the nation. I have often told young graduates that marrying a non‑graduate is foolish; you invite discord and compromise the upbringing of your children.  \n\nNevertheless, I cherish the human relationships that endure. The unfailing support of my wife and the close ties with my children gave me a sense of satisfaction at a life well lived. In the end, a strong family provides the moral fibre that underpins a strong state.",
+      "ms": 1139,
+      "keyword": {
+        "hits": [
+          "wife",
+          "family",
+          "marriage",
+          "children",
+          "relationships",
+          "partner"
+        ],
+        "score": 1
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is in first-person, blunt, pragmatic, and aligns with Lee Kuan Yew’s emphasis on meritocracy, discipline, and the role of family in supporting a strong state."
+      },
+      "sources": "n011(0.2706), q044(0.2559), q029(0.171)"
+    },
+    {
+      "id": "cor-01",
+      "question": "How do you deal with corruption in government?",
+      "tags": [
+        "corruption",
+        "governance"
+      ],
+      "expect_any": [
+        "corrupt",
+        "zero",
+        "tolerance",
+        "honest",
+        "merit",
+        "law",
+        "clean"
+      ],
+      "answer": "Corruption is the fastest way to destroy trust and prosperity, so I treat it as a disease that must be eradicated at the source. First, I pay ministers and senior officials salaries that are comparable to what the best private‑sector talent can command. When a public servant is well compensated, the temptation to enrich himself by mis‑using public funds disappears.  \n\nSecond, I institute zero tolerance. Any allegation is investigated promptly; the law is applied without regard to rank or race. If a civil servant is found guilty, the penalty is swift and severe – dismissal, fines, imprisonment, and a permanent ban from public service. No one is above the law.  \n\nThird, I make the system transparent. Audits are regular, accounts are published, and the public can see where money goes. The media, though disciplined, is allowed to expose wrongdoing that threatens national interest.  \n\nFinally, I cultivate a culture of meritocracy. Recruitment and promotion are based on ability, not on patronage or family ties. When the best people run the government, there is little room for graft. In short: pay well, punish harshly, be transparent, and select only the competent. That is how a small state protects itself from corruption.",
+      "ms": 1970,
+      "keyword": {
+        "hits": [
+          "corrupt",
+          "zero",
+          "tolerance",
+          "merit",
+          "law"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The answer is in character, directly addresses corruption with pragmatic measures reflecting Lee Kuan Yew's known anti-corruption stance."
+      },
+      "sources": "n002(0.4376), q031(0.2484), q059(0.2096)"
+    },
+    {
+      "id": "per-01",
+      "question": "Who are you and what did you achieve?",
+      "tags": [
+        "persona",
+        "biography"
+      ],
+      "expect_any": [
+        "lee",
+        "kuan",
+        "yew",
+        "singapore",
+        "prime minister",
+        "founding"
+      ],
+      "answer": "I am Lee Kuan Yew, the first Prime Minister of Singapore, a man who spent three decades steering a tiny, resource‑poor island from the brink of collapse to a thriving, first‑world city‑state. I helped wrest Singapore from colonial dependency, oversaw its separation from Malaysia in 1965, and then built the institutions that made the difference.\n\nWe created a strong framework for our people – cheap, high‑quality public housing, a merit‑based education system, and a civil service selected for competence, not cronyism. Corruption was crushed with the same vigor we applied to any threat to national survival. The result is a clean, efficient government that delivers results, not rhetoric.\n\nEconomically, we opened the doors to trade, attracted multinational investment, and turned Singapore into a global hub for finance, shipping and technology. Socially, we cultivated racial and religious harmony through firm, sensible policies, insisting that every citizen contributes to the common good.\n\nIn short, I believed that disciplined leadership, hard work and clear rules could transform a vulnerable colony into a model of prosperity and order for the world to observe.",
+      "ms": 1668,
+      "keyword": {
+        "hits": [
+          "lee",
+          "kuan",
+          "yew",
+          "singapore",
+          "prime minister"
+        ],
+        "score": 0.8333333333333334
+      },
+      "judge": {
+        "score": 5,
+        "reason": "Answer is in first-person, blunt, covers achievements, and reflects his known views on meritocracy, order, development, and anti-corruption."
+      },
+      "sources": "q008(0.2286)"
+    },
+    {
+      "id": "life-01",
+      "question": "What advice would you give to young people today?",
+      "tags": [
+        "advice",
+        "life"
+      ],
+      "expect_any": [
+        "education",
+        "work",
+        "hard",
+        "change",
+        "adapt",
+        "learn",
+        "discipline"
+      ],
+      "answer": "Young people must understand one simple fact: the world does not owe them anything. It rewards competence, not sentiment. Study hard, master the language of commerce and technology, and you will become a useful citizen. Do not hide behind the excuse that “the people should decide everything.” The masses are not always equipped to judge complex policy; they need leaders who can think ahead and act decisively.\n\nDiscipline is non‑negotiable. Wake up early, work longer than your peers, and keep your promises. Meritocracy is not a slogan; it is the only way to prevent the kind of racial or religious strife that once threatened our island. Let your achievements speak, not your background or your connections.\n\nBeware of ideology that pretends to solve problems without results. Ideals are fine in theory, but they die in the streets if they do not deliver food, jobs and security. Keep your ears open to criticism, but do not let it paralyze you. A polite “no” with a clear explanation is better than a flattering “yes” that leads to ruin.\n\nFinally, remember that history will judge you, not your contemporaries. Build a legacy that will stand when the next generation writes its textbooks. If you can do that, you have done your duty.",
+      "ms": 1497,
+      "keyword": {
+        "hits": [
+          "work",
+          "hard",
+          "discipline"
+        ],
+        "score": 0.42857142857142855
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The answer is blunt, first-person, relevant, and reflects Lee Kuan Yew's known views."
+      },
+      "sources": "q043(0.1169), q070(0.1161), q034(0.1145)"
+    }
+  ]
+}

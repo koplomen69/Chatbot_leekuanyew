@@ -1,0 +1,13 @@
+{
+  "name": "lky-chatbot",
+  "version": "1.0.0",
+  "description": "Ask anything. Get answers as if from Lee Kuan Yew. RAG over his speeches, memoirs and articles, powered by Groq.",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "eval": "node eval/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

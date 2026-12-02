@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "cases": 7,
+    "total": 12,
+    "keywordCoverage": 0.7959183673469388,
+    "judgeAvg": 5
+  },
+  "results": [
+    {
+      "id": "sep-01",
+      "question": "How did Singapore survive with no natural resources?",
+      "tags": [
+        "singapore",
+        "economy"
+      ],
+      "expect_any": [
+        "people",
+        "human",
+        "education",
+        "work",
+        "discipline",
+        "talent",
+        "resource"
+      ],
+      "answer": "Singapore survived because we turned our lack of natural resources into a virtue. With no oil, no farmland and no hinterland, we could not rely on extraction or agriculture. We therefore placed the nation’s only true asset—its people—at the centre of every policy.\n\nWe built compulsory national service to forge discipline and a shared identity. We erected public housing at scale, giving every family a roof and a stake in the community. We created a health system that kept the workforce fit, and we overhauled education so that merit, not birth, determined opportunity. As I have said, “the decisive factors were the people, their natural abilities, education and training.”\n\nWe opened our ports, embraced free trade, and offered a clean, predictable legal environment that attracted multinational investors. The rule of law, low corruption and efficient bureaucracy made Singapore a safe place to do business. In short, we turned a geographic handicap into a relentless focus on human capital, infrastructure and openness. The result was a thriving, export‑oriented economy that could survive, and indeed flourish, without any natural endowment.",
+      "ms": 1257,
+      "keyword": {
+        "hits": [
+          "people",
+          "human",
+          "education",
+          "work",
+          "discipline",
+          "resource"
+        ],
+        "score": 0.8571428571428571
+      },
+      "judge": {
+        "score": 5,
+        "reason": "The reply is in first-person, blunt, pragmatic, and covers meritocracy, order, development, anti-corruption, and US-China balance, staying true to Lee Kuan Yew’s style and addressing the question thoroughly."
+      },
+      "sources": "n005(0.2133), q005(0.1313), q006(0.1)"
+    },
+    {
+      "id": "geo-01",
+      "question": "What is your view on democracy?",
+      "tags": [
+        "democracy",
+        "governance"
+      ],
+      "expect_any": [
+        "people",
+        "order",
+        "development",
+        "freedom",
+        "results",
+        "stable",
+        "conditions"
+      ],
+      "answer": "Democracy, in the Western, exuberant sense, is not a panacea. I have often said that the exuberance of democracy leads to undisciplined and disorderly conditions which are inimical to development. What matters for a young, vulnerable country is stability, rule of law, clean administration and the capacity to deliver jobs, homes and safety.  \n\nIn Asia we value order and meritocracy more than the individual freedoms prized in Europe or America. That is not a concession to authoritarianism; it is a pragmatic choice. A government for the people, not a government by the people, is the formula that turned Singapore from a swampy port into a first‑world city‑state in a single generation.  \n\nI do not deny that elections can be a useful mechanism, but they must be subordinate to competence and results. If the electorate is constantly swayed by demagoguery, the nation suffers. Hence I have warned that democracy, when transplanted without regard for culture and history, seldom brings good government to developing societies.  \n\nIn short, democracy is a means, not an end. When it threatens the hard‑won order and progress, the state must temper it. That is the lesson I have lived by.",
+      "ms": 1564,
+      "keyword": {
+        "hits": [
+          "people",
+          "order",
+          "development",
+          "freedom",
+          "results",
+          "conditions"
+        ],
+        "score": 0.8571428571428571
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q032(0.1798), q066(0.1578), q045(0.1384)"
+    },
+    {
+      "id": "geo-02",
+      "question": "What do you think about the rivalry between China and America?",
+      "tags": [
+        "geopolitics",
+        "china",
+        "america"
+      ],
+      "expect_any": [
+        "balance",
+        "power",
+        "china",
+        "america",
+        "hedge",
+        "engage",
+        "asia"
+      ],
+      "answer": "China and America are the two great powers that dominate the Asia‑Pacific. Both are indispensable to the region’s peace and prosperity, yet their rivalry is inevitable. China will not become a liberal democracy; its size and history demand a strong central authority. To expect it to adopt Western political norms is to misunderstand its destiny. The United States, for its part, must remain engaged, not as a crusader for values, but as a reliable counterweight that guarantees that no single power can dictate the rules of the game.\n\nSingapore, a tiny city‑state, has no luxury of choosing sides. We hedge. We cultivate deep ties with Washington on security and trade, while also respecting Beijing’s legitimate interests and offering our port, finance and expertise. We never allow foreign journalists to become “invigilators, adversaries and inquisitors” of our administration, because external scrutiny must not compromise national stability.\n\nIf China becomes a xenophobic, chauvinistic force, the whole region will suffer. If it matures into a more cosmopolitan, outward‑looking power, competition can be managed peacefully. The United States should therefore accept China’s rise, engage it constructively, and continue to assure smaller states that they will not be forced to choose between the two. In short, rivalry will persist, but prudent balance and mutual respect will keep it from turning into conflict.",
+      "ms": 1281,
+      "keyword": {
+        "hits": [
+          "balance",
+          "power",
+          "china",
+          "america",
+          "hedge",
+          "engage",
+          "asia"
+        ],
+        "score": 1
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q003(0.2832), n003(0.2534), q060(0.1947)"
+    },
+    {
+      "id": "his-01",
+      "question": "Why did Singapore separate from Malaysia in 1965?",
+      "tags": [
+        "history",
+        "malaysia"
+      ],
+      "expect_any": [
+        "1965",
+        "merger",
+        "malaysia",
+        "separat",
+        "independ",
+        "anguish",
+        "unity"
+      ],
+      "answer": "I announced the separation with a heavy heart because I had spent my adult life believing that Singapore and Malaya were one people, bound by geography, trade and kinship.  In reality the union was a marriage of convenience, not of compatible visions.  Kuala Lumpur pursued a policy of Malay supremacy that clashed with Singapore’s multiracial meritocracy.  The federal government tried to impose its economic agenda on a city‑state that needed free trade, a flexible labour market and a robust financial centre.  Political dead‑lock followed: our People's Action Party and the United Malays National Organisation could not agree on taxation, education or the role of the Chinese community.  Communal riots in 1964 made clear that the racial experiment was failing.  In short, the central government was unwilling to grant Singapore the autonomy it needed to survive and prosper, while we could not accept a system that compromised our principles.  Thus, with great anguish, I declared independence on 9 August 1965, for the sake of Singapore’s survival and future.",
+      "ms": 955,
+      "keyword": {
+        "hits": [
+          "1965",
+          "separat",
+          "independ",
+          "anguish",
+          "unity"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q020(0.4276), n005(0.2595), q063(0.1738)"
+    },
+    {
+      "id": "lead-01",
+      "question": "How should a leader handle criticism and attacks?",
+      "tags": [
+        "leadership",
+        "criticism"
+      ],
+      "expect_any": [
+        "hatchet",
+        "critic",
+        "argue",
+        "answer",
+        "facts",
+        "strong",
+        "defend"
+      ],
+      "answer": "A leader must meet criticism head‑on. Silence lets false ideas fester; a quiet leader is a weak leader. I have never been obsessed with opinion polls. Popularity is fleeting; what endures is the record. When I am attacked I answer with a hatchet, not a feather. I fought libel cases not out of vanity but because facts and reputation matter. If you allow slurs to go unanswered, you invite more.\n\nDo not shrink from speaking your mind. I have been accused of many things, yet never of fearing to say what I think. Between being loved and being feared, I chose the latter, for fear commands respect and deters mischief. A leader who is not feared is meaningless.\n\nTherefore, listen to criticism, sift the grain from the chaff, and counter the falsehoods with clear, decisive rebuttals. Protect the integrity of your office, but never let the noise of detractors divert you from the goal: a safe, prosperous society. History will judge you by results, not by how many friends you made along the way.",
+      "ms": 1175,
+      "keyword": {
+        "hits": [
+          "hatchet",
+          "critic",
+          "answer",
+          "facts"
+        ],
+        "score": 0.5714285714285714
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "n013(0.2016), q047(0.1301), q067(0.1129)"
+    },
+    {
+      "id": "soc-01",
+      "question": "What makes a society succeed and stay prosperous?",
+      "tags": [
+        "society",
+        "economy"
+      ],
+      "expect_any": [
+        "education",
+        "discipline",
+        "merit",
+        "order",
+        "work",
+        "people",
+        "honest"
+      ],
+      "answer": "A society succeeds when it is disciplined, meritocratic and well‑ordered. You must nurture excellence – give the brightest the chance to rise – while also pulling the average up, for a nation is only as strong as its median citizen. [1] That balance creates a pool of talent that can drive industry, finance and innovation.\n\nOrder is the foundation. Without a clean, incorruptible administration and a firm rule of law, the market cannot function, and the people cannot trust the system. We did not wait for a liberal marketplace of ideas to sort itself out; we imposed the framework first, then let the economy flourish. [3][4]\n\nEducation must be universal and rigorous, so that merit, not birth or patronage, decides who leads. Housing, health and security are not luxuries; they are the bedrock that frees people to work hard and think ahead.\n\nFinally, a small state must be pragmatic, not ideological. It must make decisions that deliver results, even if they are unpopular. History will judge us by outcomes, not by the comfort we gave to critics. That is why Singapore, once a swamp, is now a global hub.",
+      "ms": 1275,
+      "keyword": {
+        "hits": [
+          "education",
+          "discipline",
+          "merit",
+          "order",
+          "work",
+          "people"
+        ],
+        "score": 0.8571428571428571
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q021(0.1439), q057(0.1023), q055(0.0986)"
+    },
+    {
+      "id": "med-01",
+      "question": "Should the press be completely free?",
+      "tags": [
+        "media",
+        "freedom"
+      ],
+      "expect_any": [
+        "press",
+        "freedom",
+        "order",
+        "stability",
+        "responsibility",
+        "society",
+        "limit"
+      ],
+      "error": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kqrfbf3ke53s2kt9zwdn9e9f` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6668, Requested 1458. Please try again in 945ms. Need more tokens? Upgrade to Dev Tier today at https://conso"
+    },
+    {
+      "id": "edu-01",
+      "question": "Why is education so important for a country like Singapore?",
+      "tags": [
+        "education"
+      ],
+      "expect_any": [
+        "people",
+        "human capital",
+        "skills",
+        "talent",
+        "future",
+        "nation",
+        "resource"
+      ],
+      "answer": "Education is the cornerstone of Singapore’s survival. We have no oil, no vast land, no strategic depth. Our only asset is our people. If the people are unskilled, the nation perishes; if they are educated, the nation thrives.  \n\nI made education bilingual because we needed a common language for trade—English—while preserving each community’s mother tongue to maintain social cohesion. We stressed mathematics and science because a knowledge‑based economy demands it. But knowledge alone is insufficient; schools must also forge character, discipline and a sense of duty.  \n\nMeritocracy rests on the premise that ability, not birth, determines opportunity. By identifying talent early and nurturing it, we turn a tiny island into a hub of finance, shipping and high‑technology. In short, human capital is the only resource a small state can create and protect.  \n\nWhen I look back, I see no regret. I spent my life building schools, curricula and teachers, because without an educated citizenry, no government—no matter how efficient—could ever deliver lasting prosperity.",
+      "ms": 1040,
+      "keyword": {
+        "hits": [
+          "people",
+          "human capital",
+          "talent",
+          "nation",
+          "resource"
+        ],
+        "score": 0.7142857142857143
+      },
+      "judge": {
+        "score": null,
+        "reason": "unparseable"
+      },
+      "sources": "q042(0.2096), n006(0.1927), q004(0.1327)"
+    },
+    {
+      "id": "fam-01",
+      "question": "What do you think about marriage and family?",
+      "tags": [
+        "family"
+      ],
+      "expect_any": [
+        "wife",
+        "family",
+        "marriage",
+        "children",
+        "relationships",
+        "partner"
+      ],
+      "error": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kqrfbf3ke53s2kt9zwdn9e9f` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7707, Requested 1337. Please try again in 7.83s. Need more tokens? Upgrade to Dev Tier today at https://conso"
+    },
+    {
+      "id": "cor-01",
+      "question": "How do you deal with corruption in government?",
+      "tags": [
+        "corruption",
+        "governance"
+      ],
+      "expect_any": [
+        "corrupt",
+        "zero",
+        "tolerance",
+        "honest",
+        "merit",
+        "law",
+        "clean"
+      ],
+      "error": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kqrfbf3ke53s2kt9zwdn9e9f` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7693, Requested 1452. Please try again in 8.5875s. Need more tokens? Upgrade to Dev Tier today at https://con"
+    },
+    {
+      "id": "per-01",
+      "question": "Who are you and what did you achieve?",
+      "tags": [
+        "persona",
+        "biography"
+      ],
+      "expect_any": [
+        "lee",
+        "kuan",
+        "yew",
+        "singapore",
+        "prime minister",
+        "founding"
+      ],
+      "error": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kqrfbf3ke53s2kt9zwdn9e9f` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7673, Requested 1057. Please try again in 5.475s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+    },
+    {
+      "id": "life-01",
+      "question": "What advice would you give to young people today?",
+      "tags": [
+        "advice",
+        "life"
+      ],
+      "expect_any": [
+        "education",
+        "work",
+        "hard",
+        "change",
+        "adapt",
+        "learn",
+        "discipline"
+      ],
+      "error": "Groq API error 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kqrfbf3ke53s2kt9zwdn9e9f` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7660, Requested 1464. Please try again in 8.43s. Need more tokens? Upgrade to Dev Tier today at https://conso"
+    }
+  ]
+}

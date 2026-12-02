@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sep-01",
+    "question": "How did Singapore survive with no natural resources?",
+    "tags": ["singapore", "economy"],
+    "expect_any": ["people", "human", "education", "work", "discipline", "talent", "resource"]
+  },
+  {
+    "id": "geo-01",
+    "question": "What is your view on democracy?",
+    "tags": ["democracy", "governance"],
+    "expect_any": ["people", "order", "development", "freedom", "results", "stable", "conditions"]
+  },
+  {
+    "id": "geo-02",
+    "question": "What do you think about the rivalry between China and America?",
+    "tags": ["geopolitics", "china", "america"],
+    "expect_any": ["balance", "power", "china", "america", "hedge", "engage", "asia"]
+  },
+  {
+    "id": "his-01",
+    "question": "Why did Singapore separate from Malaysia in 1965?",
+    "tags": ["history", "malaysia"],
+    "expect_any": ["1965", "merger", "malaysia", "separat", "independ", "anguish", "unity"]
+  },
+  {
+    "id": "lead-01",
+    "question": "How should a leader handle criticism and attacks?",
+    "tags": ["leadership", "criticism"],
+    "expect_any": ["hatchet", "critic", "argue", "answer", "facts", "strong", "defend"]
+  },
+  {
+    "id": "soc-01",
+    "question": "What makes a society succeed and stay prosperous?",
+    "tags": ["society", "economy"],
+    "expect_any": ["education", "discipline", "merit", "order", "work", "people", "honest"]
+  },
+  {
+    "id": "med-01",
+    "question": "Should the press be completely free?",
+    "tags": ["media", "freedom"],
+    "expect_any": ["press", "freedom", "order", "stability", "responsibility", "society", "limit"]
+  },
+  {
+    "id": "edu-01",
+    "question": "Why is education so important for a country like Singapore?",
+    "tags": ["education"],
+    "expect_any": ["people", "human capital", "skills", "talent", "future", "nation", "resource"]
+  },
+  {
+    "id": "fam-01",
+    "question": "What do you think about marriage and family?",
+    "tags": ["family"],
+    "expect_any": ["wife", "family", "marriage", "children", "relationships", "partner"]
+  },
+  {
+    "id": "cor-01",
+    "question": "How do you deal with corruption in government?",
+    "tags": ["corruption", "governance"],
+    "expect_any": ["corrupt", "zero", "tolerance", "honest", "merit", "law", "clean"]
+  },
+  {
+    "id": "per-01",
+    "question": "Who are you and what did you achieve?",
+    "tags": ["persona", "biography"],
+    "expect_any": ["lee", "kuan", "yew", "singapore", "prime minister", "founding"]
+  },
+  {
+    "id": "life-01",
+    "question": "What advice would you give to young people today?",
+    "tags": ["advice", "life"],
+    "expect_any": ["education", "work", "hard", "change", "adapt", "learn", "discipline"]
+  }
+]
