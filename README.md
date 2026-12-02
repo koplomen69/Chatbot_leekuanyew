@@ -6,7 +6,7 @@ A chatbot that answers **any question as if it were Lee Kuan Yew** — grounded 
 
 ## Demo
 
-Live demo: _add your Vercel URL here_
+Live demo: [https://lky-chatbot-three.vercel.app](https://lky-chatbot-three.vercel.app)
 
 Example interactions (from `eval/` runs):
 
